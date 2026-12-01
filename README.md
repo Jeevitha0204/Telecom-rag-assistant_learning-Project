@@ -46,7 +46,7 @@ Through this project, I explored:
 
 - `notebooks/vector_db_basics.ipynb` – Exploring ChromaDB and similarity search.
 - `notebooks/rag_demo.ipynb` – Step-by-step RAG implementation.
-- `documents/` – Reference document, if redistribution is permitted.
+- `documents/` – Reference document.
 
 ## Example Questions
 
