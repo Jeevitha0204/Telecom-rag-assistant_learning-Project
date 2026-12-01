@@ -56,6 +56,10 @@ Through this project, I explored:
 - How does international roaming work?
 - What is SIM swap fraud?
 
+## Sample 
+<img width="551" height="378" alt="image" src="https://github.com/user-attachments/assets/9bf65d67-e7b1-4f42-b36e-ec3b5c54f2d6" />
+
+
 ## Key Learning Outcome
 
 This project helped me understand how RAG connects an LLM with external documents and how vector databases help retrieve relevant information before generating answers.
