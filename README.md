@@ -2,7 +2,7 @@
 
 ## About This Project
 
-This project is a hands-on implementation of Retrieval-Augmented Generation (RAG), created as part of my Generative AI learning journey.
+This project is a hands-on implementation of Retrieval-Augmented Generation (RAG), created as part of my Agentic AI learning journey.
 
 I explored how Vector Databases and RAG work together to build an AI-powered question-answering system using a telecom technical reference document.
 
